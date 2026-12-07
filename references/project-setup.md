@@ -13,7 +13,7 @@ npm view vite version
 npm view vite engines --json
 ```
 
-As of the last skill update, current published versions were `helios-web@0.10.9`, `helios-network@0.10.3`, and `vite@8.1.0`. Vite 8 requires Node `^20.19.0 || >=22.12.0`; if the target environment must support Node 18, use a compatible Vite line instead.
+As of the last skill update, current published versions were `helios-web@0.11.0`, `helios-network@0.11.1`, and `vite@8.1.0`. Vite 8 requires Node `^20.19.0 || >=22.12.0`; if the target environment must support Node 18, use a compatible Vite line instead.
 
 ```json
 {
@@ -27,8 +27,8 @@ As of the last skill update, current published versions were `helios-web@0.10.9`
     "preview": "vite preview"
   },
   "dependencies": {
-    "helios-network": "^0.10.3",
-    "helios-web": "^0.10.9"
+    "helios-network": "^0.11.1",
+    "helios-web": "^0.11.0"
   },
   "devDependencies": {
     "vite": "^8.1.0"
